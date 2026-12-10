@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Boka rum - Hotel E</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Hotel E</h1>
+            <nav>
+                <a href="index.html">Hem</a>
+                <a href="boka.html">Boka rum</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="booking">
+                <h2>Boka din vistelse</h2>
+                <p>
+                    Välj datum och antal gäster för att hitta ett rum som passar
+                    dig.
+                </p>
+
+                <form class="booking-form">
+                    <div class="booking-field">
+                        <label for="checkin">Incheckning</label>
+                        <input type="date" id="checkin" required />
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="checkout">Utcheckning</label>
+                        <input type="date" id="checkout" required />
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="guests">Antal gäster</label>
+                        <input
+                            type="number"
+                            id="guests"
+                            min="1"
+                            max="10"
+                            value="2"
+                            required
+                        />
+                    </div>
+
+                    <button type="submit" class="button">
+                        SÖK TILLGÄNGLIGA RUM
+                    </button>
+                </form>
+            </section>
+
+            <section class="experience">
+                <div class="cards">
+                    <div class="card">
+                        <img src="images/Våra rum.jpg" alt="Hotellrum" />
+                        <h3>Våra rum</h3>
+                        <p>Bekväma rum för en avkopplande vistelse.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/Spa.jpg" alt="Spa" />
+                        <h3>Spa & Relax</h3>
+                        <p>Njut av lugn och avkoppling i vår spaavdelning.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/Restaurang.jpg" alt="Restaurang" />
+                        <h3>Restaurang</h3>
+                        <p>Upplev god mat i en trevlig miljö.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="kontakt">
+            <p>
+                Hotel E | E-post: info@hotele.se | Telefon: 08-123 45 67 |
+                Adress: Stockholmsgatan 17 163 75
+            </p>
+        </footer>
+    </body>
+</html>
